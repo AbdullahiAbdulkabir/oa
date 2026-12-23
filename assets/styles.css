@@ -31,3 +31,4 @@ footer{background:var(--brown);border-top:8px solid var(--gold);color:#fff}foote
 .social{list-style:none;display:flex;gap:12px;margin:22px 0 0;padding:0}.social a{display:grid;place-content:center;width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;color:#fff;transition:.2s}.social a:hover{background:var(--gold);color:var(--brown)}footer a:focus-visible{outline-color:#fff}footer .social+p{margin-top:18px}
 .book-photo{display:block;width:100%;height:auto}@media(max-width:620px){.book-photo{margin-bottom:38px}}
 .advisor{grid-column:1/-1}@media(min-width:621px){.advisor{display:flex}.advisor img{width:32%;max-width:300px;min-height:100%;aspect-ratio:4/5;object-position:50% 15%}.advisor>div{padding:36px 40px 36px 0}}
+@media(min-width:621px){.advisors{grid-template-columns:1fr 1fr}}
